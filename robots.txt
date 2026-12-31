@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://felinyoike.github.io/sitemap.xml
